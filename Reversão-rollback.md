@@ -59,5 +59,5 @@ Não é reversão comum: é incidente de segurança. Siga [SECURITY.md](https://
 
 [← Processo de implantação](Processo-de-implantação) · [Início](Home) · [Índice](Índice-da-wiki) · [Monitoramento e logs →](Monitoramento-e-logs)
 
-<sub>Wiki do PEC → BPA e RAAS · sem dados de pacientes (LGPD) · em caso de divergência, valem os documentos de docs/</sub>
+<sub>Wiki do Hermes · sem dados de pacientes (LGPD) · em caso de divergência, valem os documentos de docs/</sub>
 <!-- fim da navegação -->

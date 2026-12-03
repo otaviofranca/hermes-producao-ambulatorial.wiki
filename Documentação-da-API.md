@@ -82,5 +82,5 @@ Detalhes de cada uma em [Endpoints](Endpoints).
 
 [← 6. API local](6.-API-local) · [Início](Home) · [Índice](Índice-da-wiki) · [Autenticação na API →](Autenticação-na-API)
 
-<sub>Wiki do PEC → BPA e RAAS · sem dados de pacientes (LGPD) · em caso de divergência, valem os documentos de docs/</sub>
+<sub>Wiki do Hermes · sem dados de pacientes (LGPD) · em caso de divergência, valem os documentos de docs/</sub>
 <!-- fim da navegação -->

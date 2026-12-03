@@ -91,5 +91,5 @@ Veja [Processo de implantação](Processo-de-implantação#lançar-uma-versão).
 
 [← 9. Comunidade](9.-Comunidade) · [Início](Home) · [Índice](Índice-da-wiki) · [Equipe e mantenedores →](Equipe-e-mantenedores)
 
-<sub>Wiki do PEC → BPA e RAAS · sem dados de pacientes (LGPD) · em caso de divergência, valem os documentos de docs/</sub>
+<sub>Wiki do Hermes · sem dados de pacientes (LGPD) · em caso de divergência, valem os documentos de docs/</sub>
 <!-- fim da navegação -->

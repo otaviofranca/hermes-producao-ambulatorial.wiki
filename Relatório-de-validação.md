@@ -140,5 +140,5 @@ O relatório recusa qualquer identificador com 11 dígitos ou mais, que poderia 
 
 [← Atalhos e comandos](Atalhos-e-comandos) · [Início](Home) · [Índice](Índice-da-wiki) · [Glosas →](Glosas)
 
-<sub>Wiki do PEC → BPA e RAAS · sem dados de pacientes (LGPD) · em caso de divergência, valem os documentos de docs/</sub>
+<sub>Wiki do Hermes · sem dados de pacientes (LGPD) · em caso de divergência, valem os documentos de docs/</sub>
 <!-- fim da navegação -->

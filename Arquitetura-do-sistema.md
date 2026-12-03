@@ -110,7 +110,7 @@ As decisões estruturais estão em [Decisões de arquitetura (ADRs)](Decisões-d
 |---|---|
 | Segurança e privacidade | Somente leitura, IDs técnicos, verificação de LGPD no commit e na CI, tela só local |
 | Correção | Validação completa antes de gravar; layout gerado dos PDFs; teste de importação nos programas oficiais |
-| Testabilidade | `servico.py` sem HTTP; extração trocável por dados fictícios; banco simulado; 380 testes |
+| Testabilidade | `servico.py` sem HTTP; extração trocável por dados fictícios; banco simulado; 385 testes |
 | Manutenibilidade | Funções pequenas, regras com decisão registrada, documentação e wiki |
 | Portabilidade | Uso em Windows; testes em Linux e Windows na CI |
 | Extensibilidade | Unidade por configuração; instrumento novo segue o mesmo desenho de `raas/` e `bpa/` |
@@ -135,5 +135,5 @@ As decisões estruturais estão em [Decisões de arquitetura (ADRs)](Decisões-d
 
 [← 5. Técnico](5.-Técnico) · [Início](Home) · [Índice](Índice-da-wiki) · [Diagramas e fluxogramas →](Diagramas-e-fluxogramas)
 
-<sub>Wiki do PEC → BPA e RAAS · sem dados de pacientes (LGPD) · em caso de divergência, valem os documentos de docs/</sub>
+<sub>Wiki do Hermes · sem dados de pacientes (LGPD) · em caso de divergência, valem os documentos de docs/</sub>
 <!-- fim da navegação -->

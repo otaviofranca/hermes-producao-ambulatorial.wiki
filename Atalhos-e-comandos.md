@@ -90,5 +90,5 @@ Fluxo completo em [Fluxo de Git](Fluxo-de-Git).
 
 [← Exemplos de uso](Exemplos-de-uso) · [Início](Home) · [Índice](Índice-da-wiki) · [Relatório de validação →](Relatório-de-validação)
 
-<sub>Wiki do PEC → BPA e RAAS · sem dados de pacientes (LGPD) · em caso de divergência, valem os documentos de docs/</sub>
+<sub>Wiki do Hermes · sem dados de pacientes (LGPD) · em caso de divergência, valem os documentos de docs/</sub>
 <!-- fim da navegação -->

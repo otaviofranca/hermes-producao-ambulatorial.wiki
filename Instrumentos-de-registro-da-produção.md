@@ -108,5 +108,5 @@ Instrumento do SIH, capturado pelo SISAIH01. Exige os dados da internação e um
 
 [← Sistemas de informação do SUS](Sistemas-de-informação-do-SUS) · [Início](Home) · [Índice](Índice-da-wiki) · [O PEC e-SUS APS →](O-PEC-e‐SUS-APS)
 
-<sub>Wiki do PEC → BPA e RAAS · sem dados de pacientes (LGPD) · em caso de divergência, valem os documentos de docs/</sub>
+<sub>Wiki do Hermes · sem dados de pacientes (LGPD) · em caso de divergência, valem os documentos de docs/</sub>
 <!-- fim da navegação -->

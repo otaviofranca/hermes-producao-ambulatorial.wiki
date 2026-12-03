@@ -109,5 +109,5 @@ Nunca edite os YAML de `layouts/` à mão ([Como estender o sistema](Como-estend
 
 [← Regras de negócio](Regras-de-negócio) · [Início](Home) · [Índice](Índice-da-wiki) · [Mapeamento do PEC →](Mapeamento-do-PEC)
 
-<sub>Wiki do PEC → BPA e RAAS · sem dados de pacientes (LGPD) · em caso de divergência, valem os documentos de docs/</sub>
+<sub>Wiki do Hermes · sem dados de pacientes (LGPD) · em caso de divergência, valem os documentos de docs/</sub>
 <!-- fim da navegação -->

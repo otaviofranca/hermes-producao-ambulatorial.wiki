@@ -65,10 +65,6 @@ A tela abre em janela própria do Microsoft Edge (procurado nas pastas de progra
 
 Nenhum dado pessoal vai ao GitHub: o gancho de commit e a CI bloqueiam ([Segurança e autenticação](Segurança-e-autenticação)).
 
-## Assistentes de IA
-
-O projeto é mantido também com a ajuda de assistentes de IA, como o Claude Code, que seguem as regras de [CLAUDE.md](https://github.com/otaviofranca/hermes-producao-ambulatorial/blob/main/CLAUDE.md). A regra central vale para qualquer assistente: **nenhum dado real de paciente entra na conversa**; dúvidas se descrevem pela estrutura.
-
 ## Leia também
 
 - [Sistemas de informação do SUS](Sistemas-de-informação-do-SUS)
@@ -81,5 +77,5 @@ O projeto é mantido também com a ajuda de assistentes de IA, como o Claude Cod
 
 [← Webhooks e eventos](Webhooks-e-eventos) · [Início](Home) · [Índice](Índice-da-wiki) · [7. Desenvolvimento →](7.-Desenvolvimento)
 
-<sub>Wiki do PEC → BPA e RAAS · sem dados de pacientes (LGPD) · em caso de divergência, valem os documentos de docs/</sub>
+<sub>Wiki do Hermes · sem dados de pacientes (LGPD) · em caso de divergência, valem os documentos de docs/</sub>
 <!-- fim da navegação -->

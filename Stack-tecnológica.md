@@ -68,7 +68,7 @@ HTML, CSS e JavaScript **sem bibliotecas externas**: nada é baixado da internet
 
 - **Menos superfície de ataque** num sistema que lê dados de saúde.
 - **Instalação simples** num computador de unidade: Python e um `.bat`.
-- **Manutenção possível** por quem não é programador em tempo integral, com ajuda de documentação e de assistentes.
+- **Manutenção possível** por quem não é programador em tempo integral, com a ajuda da documentação.
 - **Sem dependência de internet em tempo de uso** além das tabelas públicas do DATASUS.
 
 Dependência nova só com motivo registrado no [CHANGELOG](https://github.com/otaviofranca/hermes-producao-ambulatorial/blob/main/CHANGELOG.md) ([Padrões de código](Padrões-de-código)).
@@ -85,5 +85,5 @@ Dependência nova só com motivo registrado no [CHANGELOG](https://github.com/ot
 
 [← Estrutura de pastas](Estrutura-de-pastas) · [Início](Home) · [Índice](Índice-da-wiki) · [Decisões de arquitetura (ADRs) →](Decisões-de-arquitetura-ADRs)
 
-<sub>Wiki do PEC → BPA e RAAS · sem dados de pacientes (LGPD) · em caso de divergência, valem os documentos de docs/</sub>
+<sub>Wiki do Hermes · sem dados de pacientes (LGPD) · em caso de divergência, valem os documentos de docs/</sub>
 <!-- fim da navegação -->

@@ -90,5 +90,5 @@ O job Linux define as `PG*` apontando para o PostgreSQL de serviço, com o usuá
 
 [← Configuração via Docker](Configuração-via-Docker) · [Início](Home) · [Índice](Índice-da-wiki) · [Configuração de banco de dados →](Configuração-de-banco-de-dados)
 
-<sub>Wiki do PEC → BPA e RAAS · sem dados de pacientes (LGPD) · em caso de divergência, valem os documentos de docs/</sub>
+<sub>Wiki do Hermes · sem dados de pacientes (LGPD) · em caso de divergência, valem os documentos de docs/</sub>
 <!-- fim da navegação -->

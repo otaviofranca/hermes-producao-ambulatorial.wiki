@@ -67,7 +67,7 @@ Recrie pela receita de [banco_simulado.md](https://github.com/otaviofranca/herme
 - Guarde em local protegido, com acesso só de quem precisa, seguindo a orientação da FMS.
 - Não guarde em pen drive solto, nuvem pessoal ou e-mail.
 - Apague cópias antigas que não são mais necessárias.
-- Perda ou vazamento de cópia é incidente de segurança: avise o responsável e a FMS ([SECURITY.md](https://github.com/otaviofranca/hermes-producao-ambulatorial/blob/main/SECURITY.md)).
+- Perda ou vazamento de cópia é incidente de segurança: avise o mantenedor e a FMS ([SECURITY.md](https://github.com/otaviofranca/hermes-producao-ambulatorial/blob/main/SECURITY.md)).
 
 ## Leia também
 
@@ -81,5 +81,5 @@ Recrie pela receita de [banco_simulado.md](https://github.com/otaviofranca/herme
 
 [← Monitoramento e logs](Monitoramento-e-logs) · [Início](Home) · [Índice](Índice-da-wiki) · [9. Comunidade →](9.-Comunidade)
 
-<sub>Wiki do PEC → BPA e RAAS · sem dados de pacientes (LGPD) · em caso de divergência, valem os documentos de docs/</sub>
+<sub>Wiki do Hermes · sem dados de pacientes (LGPD) · em caso de divergência, valem os documentos de docs/</sub>
 <!-- fim da navegação -->

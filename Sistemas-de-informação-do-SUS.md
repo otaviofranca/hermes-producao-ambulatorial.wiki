@@ -8,7 +8,7 @@ O SUS registra o cuidado, os estabelecimentos, os procedimentos e a produção e
 flowchart LR
     subgraph Unidade["Na unidade de saúde"]
         PEC["PEC e-SUS APS<br>prontuário"]
-        SIS["PEC → BPA e RAAS<br>(este projeto)"]
+        SIS["Hermes<br>(este projeto)"]
         CAP["Programas de captação<br>BPA-Mag, RAAS3"]
     end
     subgraph Referencias["Tabelas e cadastros nacionais"]
@@ -78,5 +78,5 @@ Endereços e funcionamento em [Integrações de terceiros](Integrações-de-terc
 
 [← 2. Contexto do SUS](2.-Contexto-do-SUS) · [Início](Home) · [Índice](Índice-da-wiki) · [Instrumentos de registro da produção →](Instrumentos-de-registro-da-produção)
 
-<sub>Wiki do PEC → BPA e RAAS · sem dados de pacientes (LGPD) · em caso de divergência, valem os documentos de docs/</sub>
+<sub>Wiki do Hermes · sem dados de pacientes (LGPD) · em caso de divergência, valem os documentos de docs/</sub>
 <!-- fim da navegação -->

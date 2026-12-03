@@ -84,5 +84,5 @@ CNS e CPF fictícios têm dígitos válidos e prefixos artificiais (`7000000000�
 
 [← Instalação local](Instalação-local) · [Início](Home) · [Índice](Índice-da-wiki) · [Variáveis de ambiente →](Variáveis-de-ambiente)
 
-<sub>Wiki do PEC → BPA e RAAS · sem dados de pacientes (LGPD) · em caso de divergência, valem os documentos de docs/</sub>
+<sub>Wiki do Hermes · sem dados de pacientes (LGPD) · em caso de divergência, valem os documentos de docs/</sub>
 <!-- fim da navegação -->

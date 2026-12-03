@@ -136,5 +136,5 @@ Passo a passo completo em [Tutoriais](Tutoriais-passo-a-passo#tutorial-4-configu
 
 [← Configuração de banco de dados](Configuração-de-banco-de-dados) · [Início](Home) · [Índice](Índice-da-wiki) · [Solução de problemas →](Solução-de-problemas)
 
-<sub>Wiki do PEC → BPA e RAAS · sem dados de pacientes (LGPD) · em caso de divergência, valem os documentos de docs/</sub>
+<sub>Wiki do Hermes · sem dados de pacientes (LGPD) · em caso de divergência, valem os documentos de docs/</sub>
 <!-- fim da navegação -->
