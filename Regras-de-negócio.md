@@ -58,6 +58,7 @@ As regras que o sistema aplica, em linguagem direta. Cada uma vem de uma decisã
 | [D61](https://github.com/otaviofranca/hermes-producao-ambulatorial/blob/main/docs/decisoes.md#d61-correção-desatualizada-bloqueia) | Correção bloqueia se o PEC mudou o campo (`CORRECAO_DESATUALIZADA`) ou se o registro sumiu (`CORRECAO_NAO_APLICADA`); o valor corrigido passa pelas mesmas validações | Em vigor |
 | [D62](https://github.com/otaviofranca/hermes-producao-ambulatorial/blob/main/docs/decisoes.md#d62-fichas-no-formato-dos-formulários-oficiais) | Fichas da RAAS, do BPA-I e do BPA-C como os formulários oficiais; o que o formulário não tem fica num quadro à parte | Em vigor; uma divergência a confirmar |
 | [D63](https://github.com/otaviofranca/hermes-producao-ambulatorial/blob/main/docs/decisoes.md#d63-ainda-sem-preencher-na-ficha) | Nome do profissional e descrição do CID ainda não aparecem na ficha | Pendente |
+| [D64](https://github.com/otaviofranca/hermes-producao-ambulatorial/blob/main/docs/decisoes.md#d64-documento-corrigido-no-bpa-i-vale-para-todos-os-atendimentos-do-paciente) | No BPA-I, o documento corrigido em um atendimento vale para todos os atendimentos do paciente no mês; documentos diferentes bloqueiam (`CORRECAO_DIVERGENTE`) | Em vigor |
 
 ## Bases externas
 
