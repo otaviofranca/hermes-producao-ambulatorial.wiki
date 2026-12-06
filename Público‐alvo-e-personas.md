@@ -84,7 +84,7 @@ Detalhes em [Configuração de banco de dados](Configuração-de-banco-de-dados)
 
 **Objetivos:** mudar o sistema com segurança, sem quebrar regras nem expor dados.
 
-**O que o projeto oferece:** regras inegociáveis, decisões registradas, 393 testes, CI, verificação de LGPD no commit e esta wiki. Comece pelo [Guia de contribuição](Guia-de-contribuição).
+**O que o projeto oferece:** regras inegociáveis, decisões registradas, 375 testes, CI, verificação de LGPD no commit e esta wiki. Comece pelo [Guia de contribuição](Guia-de-contribuição).
 
 ## Outra unidade interessada
 
