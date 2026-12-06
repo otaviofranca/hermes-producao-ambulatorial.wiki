@@ -10,7 +10,7 @@ O sistema toca pessoas diferentes, com objetivos diferentes. As personas abaixo 
 | Profissional de saúde do CAPS | Não diretamente | Saber registrar no PEC de forma que a produção saia certa | [Do atendimento ao faturamento](Do-atendimento-ao-faturamento) |
 | Faturamento da FMS | Recebe os arquivos | Arquivos aceitos pelos sistemas oficiais; poder informar glosas | [Instrumentos de registro](Instrumentos-de-registro-da-produção) |
 | TI da FMS | Libera o acesso | Acesso seguro, somente leitura, ao banco do PEC | [Configuração de banco de dados](Configuração-de-banco-de-dados) |
-| Gestão do CAPS e da FMS | Acompanha | Entender as regras e decidir as pendências | [Regras de negócio](Regras-de-negócio) |
+| Gestão do CAPS e da FMS | Acompanha | Entender as regras e as decisões | [Regras de negócio](Regras-de-negócio) |
 | Quem mantém o código | Desenvolve | Regras claras, testes e documentação | [Guia de contribuição](Guia-de-contribuição) |
 | Outra unidade interessada | Futuro usuário | Saber se o sistema serve e como configurar | [Configuração da unidade](Configuração-da-unidade) |
 | Paciente | Titular dos dados | Proteção dos dados e cuidado registrado corretamente | [Segurança e autenticação](Segurança-e-autenticação) |
@@ -54,7 +54,7 @@ Os códigos que apontam cada problema estão em [Relatório de validação](Rela
 **Objetivos:** receber arquivos que os sistemas oficiais aceitam e informar com clareza as glosas.
 
 **Relação com o projeto**
-- Algumas regras dependem da confirmação da FMS: origem `EXT`, autorização em branco, INE em branco, origem do paciente, destino, motivo de saída, local da ação, CID principal e outras ([pendências](https://github.com/otaviofranca/hermes-producao-ambulatorial/blob/main/docs/pendencias_fms.md)).
+- As regras de preenchimento estão decididas: origem `EXT`, autorização em branco, INE em branco, origem do paciente, destino, motivo de saída, local da ação, CID principal e outras ([decisões](https://github.com/otaviofranca/hermes-producao-ambulatorial/blob/main/docs/decisoes.md)).
 - Um erro reprova o arquivo inteiro: depois da correção, a unidade reenvia toda a produção do mês ([D60](https://github.com/otaviofranca/hermes-producao-ambulatorial/blob/main/docs/decisoes.md#d60-como-a-glosa-funciona)).
 
 ## TI da FMS

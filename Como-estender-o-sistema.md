@@ -41,7 +41,7 @@ flowchart TD
     B --> C["3. Especificação gerada<br>layouts/x.yml"]
     C --> D["4. Mapeamento campo a campo<br>docs/especificacao/mapeamento_x.md"]
     D --> E{"Todo campo tem<br>fonte?"}
-    E -- não --> F["Decisão do mantenedor<br>e pergunta à FMS"]
+    E -- não --> F["Decisão do mantenedor"]
     F --> D
     E -- sim --> G["5. Consultas<br>sql/"]
     G --> H["6. Regras e gerador<br>x/regras.py, x/gerador.py"]
@@ -106,7 +106,7 @@ Gere um arquivo com dados fictícios e importe no programa oficial, numa instala
 
 ### 10. Documentação
 
-Decisões em [docs/decisoes.md](https://github.com/otaviofranca/hermes-producao-ambulatorial/blob/main/docs/decisoes.md), mapeamento em `docs/especificacao/`, perguntas em [docs/pendencias_fms.md](https://github.com/otaviofranca/hermes-producao-ambulatorial/blob/main/docs/pendencias_fms.md), [CHANGELOG](https://github.com/otaviofranca/hermes-producao-ambulatorial/blob/main/CHANGELOG.md), [docs/situacao.md](https://github.com/otaviofranca/hermes-producao-ambulatorial/blob/main/docs/situacao.md) e as páginas desta wiki: [Instrumentos de registro](Instrumentos-de-registro-da-produção), [Status](Status-do-projeto) e [Roadmap](Roadmap).
+Decisões em [docs/decisoes.md](https://github.com/otaviofranca/hermes-producao-ambulatorial/blob/main/docs/decisoes.md), mapeamento em `docs/especificacao/`, [CHANGELOG](https://github.com/otaviofranca/hermes-producao-ambulatorial/blob/main/CHANGELOG.md), [docs/situacao.md](https://github.com/otaviofranca/hermes-producao-ambulatorial/blob/main/docs/situacao.md) e as páginas desta wiki: [Instrumentos de registro](Instrumentos-de-registro-da-produção), [Status](Status-do-projeto) e [Roadmap](Roadmap).
 
 ## Leia também
 
